@@ -1,1 +1,1 @@
-My name is Kala
+My name is Kala OS
